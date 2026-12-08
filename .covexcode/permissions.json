@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "kind": "",
+      "match": "exact",
+      "pattern": "$ cd c:\\Users\\HP\\Desktop\\new_Rep && del _probe_nki.py _probe_eol.py _normalize_eol.py 2>nul & git status --short",
+      "decision": "allow",
+      "createdAt": "2026-12-07T13:20:36.076Z",
+      "source": "user",
+      "scope": "session"
+    },
+    {
+      "kind": "",
+      "match": "exact",
+      "pattern": "$ cd c:\\Users\\HP\\Desktop\\new_Rep && python _normalize_eol.py && python -m py_compile vllm_neuron\\_kernels\\mlp\\qwen3_32b_bf16_mlp_tkg.py && echo PY_COMPILE_OK && del _normalize_eol.py",
+      "decision": "allow",
+      "createdAt": "2026-12-07T13:22:46.089Z",
+      "source": "user",
+      "scope": "session"
+    },
+    {
+      "kind": "",
+      "match": "exact",
+      "pattern": "$ cd c:\\Users\\HP\\Desktop\\new_Rep && python _probe_import.py && del _probe_import.py",
+      "decision": "allow",
+      "createdAt": "2026-12-07T13:24:51.784Z",
+      "source": "user",
+      "scope": "session"
+    },
+    {
+      "kind": "",
+      "match": "exact",
+      "pattern": "$ cd c:\\Users\\HP\\Desktop\\new_Rep && del _probe_import.py 2>nul & git status --short",
+      "createdAt": "2026-12-07T13:25:00.336Z",
+      "source": "user",
+      "decision": "allow",
+      "scope": "session"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="460" viewBox="0 0 980 460" role="img" aria-labelledby="stack-title stack-desc">
+  <title id="stack-title">Where Covex Contributes to the AWS Trainium Inference Stack</title>
+  <desc id="stack-desc">Five-layer architecture diagram showing Workloads, Serving Engines, Kernels and Interfaces, Compiler and Tools, and AWS Trainium Hardware, highlighting Covex's active inference, serving, NKI kernel, and P90 benchmarking layers.</desc>
+  <defs>
+    <linearGradient id="activeFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4C1D95"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="hwFill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B2314"/>
+      <stop offset="100%" stop-color="#291D18"/>
+    </linearGradient>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .hdr { font-size: 17px; font-weight: 700; fill: #F8FAFC; }
+      .leg { font-size: 12px; font-weight: 600; fill: #CBD5E1; }
+      .cat-box { fill: #1E293B; stroke: #475569; stroke-width: 1.2; }
+      .cat-txt { font-size: 13px; font-weight: 700; fill: #E2E8F0; text-anchor: middle; }
+      .act-box { fill: url(#activeFill); stroke: #A78BFA; stroke-width: 1.6; }
+      .act-title { font-size: 13.5px; font-weight: 700; fill: #FFFFFF; text-anchor: middle; }
+      .act-sub { font-size: 11.2px; font-weight: 500; fill: #DDD6FE; text-anchor: middle; }
+      .sdk-box { fill: #131C2E; stroke: #475569; stroke-width: 1.2; stroke-dasharray: 4 3; }
+      .sdk-title { font-size: 13.5px; font-weight: 600; fill: #CBD5E1; text-anchor: middle; }
+      .sdk-sub { font-size: 11.2px; font-weight: 400; fill: #94A3B8; text-anchor: middle; }
+      .hw-box { fill: url(#hwFill); stroke: #D97706; stroke-width: 1.4; }
+      .hw-title { font-size: 13.5px; font-weight: 700; fill: #FDE68A; text-anchor: middle; }
+      .foot { font-size: 11.5px; fill: #94A3B8; }
+    </style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="978" height="458" rx="14" fill="#0B1120" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Header & Legend -->
+  <text x="26" y="36" class="font hdr">Where Covex Contributes to the AWS Trainium Stack</text>
+  <rect x="566" y="21" width="15" height="15" rx="4" class="act-box"/>
+  <text x="589" y="33" class="font leg">Covex Focus</text>
+  <rect x="684" y="21" width="15" height="15" rx="4" class="sdk-box"/>
+  <text x="707" y="33" class="font leg">Neuron SDK / Open Research Track</text>
+
+  <!-- Row 1: Workloads -->
+  <rect x="24" y="58" width="144" height="62" rx="8" class="cat-box"/>
+  <text x="96" y="94" class="font cat-txt">Workloads</text>
+
+  <rect x="180" y="58" width="252" height="62" rx="8" class="act-box"/>
+  <text x="306" y="84" class="font act-title">Online &amp; Agentic Inference</text>
+  <text x="306" y="104" class="font act-sub">GLM-5.3-Flash, Ergo, Chat &amp; Tool Use</text>
+
+  <rect x="442" y="58" width="252" height="62" rx="8" class="act-box"/>
+  <text x="568" y="84" class="font act-title">Multimodal, Audio &amp; Embeddings</text>
+  <text x="568" y="104" class="font act-sub">Qwen3-ASR, Qwen3-VL, Qwen3-Embedding</text>
+
+  <rect x="704" y="58" width="252" height="62" rx="8" class="sdk-box"/>
+  <text x="830" y="84" class="font sdk-title">Post-Training &amp; RL</text>
+  <text x="830" y="104" class="font sdk-sub">TorchTitan &amp; Fine-Tuning (Open Track)</text>
+
+  <!-- Row 2: Serving Engines -->
+  <rect x="24" y="132" width="144" height="62" rx="8" class="cat-box"/>
+  <text x="96" y="168" class="font cat-txt">Serving Engines</text>
+
+  <rect x="180" y="132" width="252" height="62" rx="8" class="act-box"/>
+  <text x="306" y="158" class="font act-title">Covex Neuron (vLLM-Neuron)</text>
+  <text x="306" y="178" class="font act-sub">Continuous Batching, Replicas &amp; Buckets</text>
+
+  <rect x="442" y="132" width="252" height="62" rx="8" class="act-box"/>
+  <text x="568" y="158" class="font act-title">TrnRT Serving Integration</text>
+  <text x="568" y="178" class="font act-sub">Host HiCache, LPM + TLRU, Strided Checkpoints</text>
+
+  <rect x="704" y="132" width="252" height="62" rx="8" class="sdk-box"/>
+  <text x="830" y="158" class="font sdk-title">Disaggregated Serving</text>
+  <text x="830" y="178" class="font sdk-sub">1P1D &amp; NIXL KV Transfer (Open Track)</text>
+
+  <!-- Row 3: Kernels & Benchmarks -->
+  <rect x="24" y="206" width="144" height="62" rx="8" class="cat-box"/>
+  <text x="96" y="235" class="font cat-txt">Kernels &amp;</text>
+  <text x="96" y="252" class="font cat-txt">Benchmarks</text>
+
+  <rect x="180" y="206" width="252" height="62" rx="8" class="act-box"/>
+  <text x="306" y="232" class="font act-title">NKI Kernels &amp; NKI Library</text>
+  <text x="306" y="252" class="font act-sub">Decode Attention, MoE, MLP, KDA / DSA</text>
+
+  <rect x="442" y="206" width="252" height="62" rx="8" class="act-box"/>
+  <text x="568" y="232" class="font act-title">C1–C32 P90 Benchmark Harness</text>
+  <text x="568" y="252" class="font act-sub">AgentX, Streaming ITL &amp; Modality Gates</text>
+
+  <rect x="704" y="206" width="252" height="62" rx="8" class="sdk-box"/>
+  <text x="830" y="232" class="font sdk-title">TorchNeuron &amp; JAX NeuronX</text>
+  <text x="830" y="252" class="font sdk-sub">Graph Tracing &amp; Framework Lowering</text>
+
+  <!-- Row 4: Compiler, Profiling & Runtime -->
+  <rect x="24" y="280" width="144" height="62" rx="8" class="cat-box"/>
+  <text x="96" y="309" class="font cat-txt">Compiler &amp;</text>
+  <text x="96" y="326" class="font cat-txt">Runtime</text>
+
+  <rect x="180" y="280" width="252" height="62" rx="8" class="sdk-box"/>
+  <text x="306" y="306" class="font sdk-title">Neuron &amp; NKI Compilers</text>
+  <text x="306" y="326" class="font sdk-sub">neuronx-cc, HLO &amp; ISA Scheduling</text>
+
+  <rect x="442" y="280" width="252" height="62" rx="8" class="act-box"/>
+  <text x="568" y="306" class="font act-title">Profiling &amp; Step Diagnostics</text>
+  <text x="568" y="326" class="font act-sub">Step Profiling, NEFF &amp; Bandwidth Audits</text>
+
+  <rect x="704" y="280" width="252" height="62" rx="8" class="sdk-box"/>
+  <text x="830" y="306" class="font sdk-title">Runtime, Collectives &amp; Deployment</text>
+  <text x="830" y="326" class="font sdk-sub">Neuron Runtime, EFA Collectives, DLCs</text>
+
+  <!-- Row 5: Hardware -->
+  <rect x="24" y="354" width="144" height="54" rx="8" class="cat-box"/>
+  <text x="96" y="386" class="font cat-txt">Hardware</text>
+
+  <rect x="180" y="354" width="776" height="54" rx="8" class="hw-box"/>
+  <text x="568" y="386" class="font hw-title">AWS Trainium2 (trn2.48xlarge · 16 Chips · 64 LNC2 Logical Cores · HBM3e) &amp; AWS Trainium3</text>
+
+  <!-- Footer -->
+  <text x="26" y="438" class="font foot">Where Covex contributes to the AWS Trainium inference stack · Layering adapted from the AWS Neuron documentation.</text>
+</svg>
